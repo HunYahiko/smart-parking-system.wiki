@@ -5,6 +5,7 @@
 2. Why Smart Parking System?
 3. Take a look at [Functional Requirements](https://github.com/HunYahiko/smart-parking-system/wiki/Functional-Requirements)
 4. Take a look at [Non-Functional Requirements](https://github.com/HunYahiko/smart-parking-system/wiki/Non-Functional-Requirements)
+5. Take a loot at [Viewpoints](https://github.com/HunYahiko/smart-parking-system/wiki/Viewpoints)
 
 ***
 
