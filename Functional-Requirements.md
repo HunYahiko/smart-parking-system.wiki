@@ -1,6 +1,6 @@
 | Issue |                                       Functional Requirements                                 | Test Case |
 |-------|-----------------------------------------------------------------------------------------------|-----------|
-|       | As a user, I want to register in the system from the first activity of the mobile application.|           |
+|[#1](https://github.com/HunYahiko/smart-parking-system/issues/1)       | As a user, I want to register in the system from the first activity of the mobile application.|           |
 |       | As a user, I want to login in the system from the first activity of the mobile application.   |           |
 |       | As a user, I want to view all parkings on a map.                                              |           |
 |       | As a user, I want to see all free parking slot in a selected parking.                         |           |
