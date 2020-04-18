@@ -14,3 +14,6 @@ Here you can see some of the viewpoints implemented during Documentation session
 ![class_top_level_repository](https://user-images.githubusercontent.com/34538578/76987930-a54ded00-694c-11ea-9c9c-598078ee6ced.PNG)
 3. Class Service View.
 ![class_top_level_service](https://user-images.githubusercontent.com/34538578/76987968-b26adc00-694c-11ea-9d3a-4495cd23896a.PNG)
+3. Entity-Relationship View.
+![entity_relationship_diagram](https://user-images.githubusercontent.com/34538578/79673454-88723700-81e2-11ea-93ed-3499548ce203.PNG)
+
