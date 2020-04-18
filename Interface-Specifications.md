@@ -5,3 +5,4 @@
 |   /v1/api/users   |    PUT     |     UserDTO      |   ?username=    |         204         |       NONE      |
 |   /v1/api/users   |    PUT     |       NONE       |   ?username=    |         201         |       NONE      |
 |   /v1/api/users   |   DELETE   |       NONE       |   ?username=    |         201         |       NONE      |
+| /v1/api/auth/sing-in |
