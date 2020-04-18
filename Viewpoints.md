@@ -16,4 +16,6 @@ Here you can see some of the viewpoints implemented during Documentation session
 ![class_top_level_service](https://user-images.githubusercontent.com/34538578/76987968-b26adc00-694c-11ea-9d3a-4495cd23896a.PNG)
 3. Entity-Relationship View.
 ![entity_relationship_diagram](https://user-images.githubusercontent.com/34538578/79673454-88723700-81e2-11ea-93ed-3499548ce203.PNG)
+4. Entity-Relationship View.(generated)
+![entity_relationship_diagram_dbeaver_generated](https://user-images.githubusercontent.com/34538578/79673523-06ced900-81e3-11ea-844d-54df57882e40.PNG)
 
