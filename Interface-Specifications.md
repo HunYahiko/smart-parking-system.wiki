@@ -1,4 +1,4 @@
 |     Endpoints     |   Method   |   Request Body   |   Response Status   |  Response Body  |
 |-------------------|------------|------------------|---------------------|-----------------|
-|   /v1/api/users   |     GET    |       NONE       |         200         | List< UserDTO > |
+|   /v1/api/users   |     GET    |       NONE       |         200         | List\<UserDTO\> |
 |-------------------|------------|------------------|---------------------|-----------------|    
