@@ -10,4 +10,4 @@
 1. Install IntelliJ IDEA, any version.
 2. Make sure Maven will resolve and download all of the dependencies.
 3. Make some adjustments to <b>application.properties</b> file regarding database connection configuration, which is located in <b>..sps-backend\\src\\main\\resources</b>
-    - Set connection URL to match your created database and schema: spring.datasource.url=jdbc:postgresql://localhost:5432/cbs
+    - Set connection URL to match your created database and schema: `spring.datasource.url=jdbc:postgresql://localhost:5432/cbs`
