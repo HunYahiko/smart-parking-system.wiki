@@ -11,6 +11,6 @@
 2. Make sure Maven will resolve and download all of the dependencies.
 3. Make some adjustments to <b>application.properties</b> file regarding database connection configuration, which is located in <b>..sps-backend\\src\\main\\resources</b>
     - Set connection URL to match your created database and schema: `spring.datasource.url=jdbc:postgresql://localhost:5432/<your database name>?currentSchema=smart_parking`
-    - Set your database username and password
+    - Set your database username and password <br>
 `spring.datasource.username=<your database username>` <br>
 `spring.datasource.password=<your database password>`
