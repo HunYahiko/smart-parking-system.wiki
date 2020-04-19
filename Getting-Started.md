@@ -4,4 +4,10 @@
 ## 1. Install the database
 1. Install PostgreSQL 10.
 2. Create a database using pgAdmin tool included with PostgreSQL or DBeaver which is more user-friendly and quite versatile.
-3.
+3. Create a schema in your database called <b>smart_parking</b>.
+
+## 2. Run the project.
+1. Install IntelliJ IDEA, any version.
+2. Make sure Maven will resolve and download all of the dependencies.
+3. Make some adjustments to <b>application.properties</b> file regarding database connection configuration, which is located in <b>..sps-backend\\src\\main\\resources</b>
+    - Set connection URL to match your created database and schema: spring.datasource.url=jdbc:postgresql://localhost:5432/cbs
