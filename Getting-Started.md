@@ -14,3 +14,5 @@
     - Set your database username and password <br>
 `spring.datasource.username=<your database username>` <br>
 `spring.datasource.password=<your database password>`
+4. For the logging to run, you must set a System Environment Variable named <b>SPS_DIR</b>, otherwise a default path is set which could make things go wrong. After the variable is set, <b>restart</b> the IDE, or the variable will not be seen.
+5. Run the project.
