@@ -16,3 +16,4 @@
 `spring.datasource.password=<your database password>`
 4. For the logging to run, you must set a System Environment Variable named <b>SPS_DIR</b>, otherwise a default path is set which could make things go wrong. After the variable is set, <b>restart</b> the IDE, or the variable will not be seen.
 5. Run the project.
+6. To test some of the REST API endpoints, you can navigate to http://localhost:8080/swagger-ui.html and enter into search field "/v3/api-docs", all the other endpoints are blocked. You will need a token for most of endpoints, so generate yourself one using a default user: "username: user, password: user". In the right corner, you will find authentication button, where you should input the returned token.
