@@ -1,6 +1,7 @@
 # Getting started
 
 ***
+# Back-end application
 ## 1. Install the database
 1. Install PostgreSQL 10.
 2. Create a database using pgAdmin tool included with PostgreSQL or DBeaver which is more user-friendly and quite versatile.
@@ -17,3 +18,13 @@
 4. For the logging to run, you must set a System Environment Variable named <b>SPS_DIR</b>, otherwise a default path is set which could make things go wrong. After the variable is set, <b>restart</b> the IDE, or the variable will not be seen.
 5. Run the project.
 6. To test some of the REST API endpoints, you can navigate to http://localhost:8080/swagger-ui.html and enter into search field "/v3/api-docs", all the other endpoints are blocked. You will need a token for most of endpoints, so generate yourself one using a default user: "username: user, password: user". In the right corner, you will find authentication button, where you should input the returned token.
+
+
+# Front-end application.
+## Run the project.
+1. You can use an IDE if you want (WebStorm), but you can do just fine without one.
+2. Install latest version of NodeJS and npm.
+3. Install latest version of Angular CLI (latest version is 9.1.x)
+4. Go to sps-frontend directory, and open a CMD.
+5. Run command "npm install" to install all the required libraries locally.
+6. Run command "ng serve" to run the application. When it is up, navigate to <b>localhost:4200/</b>
