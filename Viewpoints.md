@@ -2,7 +2,11 @@
 Here you can see some of the viewpoints implemented during Documentation session.
 
 # Functional Viewpoint
+1. Back-end functional viewpoint.
 ![functional_viewpoint](https://user-images.githubusercontent.com/34538578/76984389-72edc100-6947-11ea-9268-650a39612b3f.PNG)
+
+2. Front-end functional viewpoint.
+![front-end-architecture](https://user-images.githubusercontent.com/34538578/83038846-1b09bf80-a046-11ea-8dac-ebba2d4ea7ef.PNG)
 
 # Deployment Viewpoint
 ![deployment_viewpoint](https://user-images.githubusercontent.com/34538578/76988529-83a13580-694d-11ea-9ba2-83b42f3e5856.PNG)
