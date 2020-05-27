@@ -28,3 +28,4 @@
 4. Go to sps-frontend directory, and open a CMD.
 5. Run command "npm install" to install all the required libraries locally.
 6. Run command "ng serve" to run the application. When it is up, navigate to <b>localhost:4200/</b>
+7. Since front-end is for administrators only, please log in with <b> u:admin p:admin</b>
