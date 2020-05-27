@@ -9,3 +9,5 @@ Username and password fields both have a required validation. If no input is pro
 If <b>Remember me</b> checkbox is checked, the response token is saved in the local storage of the browser. If it is not, the token is saved in session storage. Session storage is cleared when user leaves page.
 
 If user provided wrong credentials, a message will appear on both username and password input, saying that wrong credentials were given.
+
+Since front-end is designed for administrators, only users with ADMIN role will be able to access the resources. If a successful login happens with a simple user, he will be redirected back to login once he is on dashboard page.
