@@ -21,9 +21,11 @@
 ## Dashboard Component.
 <b>Uses service</b>: ParkingLayoutService
 
-<b>REST controller path</b>: /v1/api/layouts
+<b>REST controller path</b>: /v1/api/layouts/{levelId}
 
 <b>REST controller class</b>: ParkingLayoutController
 
 <b>HTTP Method</b>: GET
+
+<b>Parameters</b>: <b>levelId</b> - the UUID of level whose layout is wished to be displayed.
 
