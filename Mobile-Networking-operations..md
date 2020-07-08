@@ -39,4 +39,5 @@ Completable confirmArrival(@Path("id")UUID bookRequestId);`
 - is used to confirm the arrival to a booked parking spot.
 
 All the networking operations were performed in an async way, thus the usage of classes from reactive IO. 
+
 To actually perform the requests, Retrofit 2 library was used.
