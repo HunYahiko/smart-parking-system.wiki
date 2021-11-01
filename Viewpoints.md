@@ -23,3 +23,5 @@ Here you can see some of the viewpoints implemented during Documentation session
 4. Entity-Relationship View.(generated)
 ![entity_relationship_diagram_dbeaver_generated](https://user-images.githubusercontent.com/34538578/79673523-06ced900-81e3-11ea-844d-54df57882e40.PNG)
 
+![image (18)](https://user-images.githubusercontent.com/34538578/139707355-e2af0240-9f35-4fbc-93ac-81449d55715d.png)
+
